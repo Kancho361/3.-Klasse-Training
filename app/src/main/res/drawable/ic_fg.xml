@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- weißes Karopapier -->
+    <path android:fillColor="#FFFFFF" android:pathData="M30,30h48v48h-48z" />
+    <path android:strokeColor="#D6E4F7" android:strokeWidth="0.8"
+        android:pathData="M30,38H78M30,46H78M30,54H78M30,62H78M30,70H78M38,30V78M46,30V78M54,30V78M62,30V78M70,30V78" />
+    <!-- Balkendiagramm in Gelb -->
+    <path android:fillColor="#FFCF3F" android:strokeColor="#1B2A4A" android:strokeWidth="1.2"
+        android:pathData="M35,74h9v-22h-9zM49,74h9v-36h-9zM63,74h9v-14h-9z" />
+    <path android:strokeColor="#1B2A4A" android:strokeWidth="2" android:pathData="M32,74H76" />
+</vector>
